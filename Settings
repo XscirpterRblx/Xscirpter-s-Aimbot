@@ -1,0 +1,10 @@
+local Settings = {
+    ESPEnabled = true,
+    TeamCheck = true,
+    WallCheck = true,
+    ESPColor = Color3.fromRGB(255, 255, 255), -- Default white
+    RGBEnabled = false,
+    FOVSize = 100, -- Default FOV (100-300 range)
+    Smoothness = 50, -- Camera smoothness (0-100)
+    LineEnabled = true -- Line from top of screen to player
+}
